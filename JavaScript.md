@@ -1,5 +1,3 @@
-# Javascript
-
 ### New Features in 2020
 
 #### Dynamic Import
